@@ -1,0 +1,24 @@
+# Arduino CLI Configuration File
+# This file helps manage Arduino CLI settings for the project
+
+board:
+  fqbn: esp32:esp32:esp32
+  # Common board options:
+  # - esp32:esp32:esp32 (Generic ESP32)
+  # - esp32:esp32:esp32doit-devkit-v1 (ESP32 DevKit v1)
+  # - esp32:esp32:nodemcu-32s (NodeMCU ESP32-S)
+  # - arduino:avr:uno (Arduino Uno)
+  # - arduino:avr:nano (Arduino Nano)
+
+port: /dev/cu.usbserial-0001
+# Change this to your actual port:
+# - macOS: /dev/cu.usbserial-* or /dev/cu.usbmodem* or /dev/cu.SLAB_USBtoUART
+# - Linux: /dev/ttyUSB0 or /dev/ttyACM0
+# - Windows: COM3, COM4, etc.
+
+# Libraries required for this project
+# Install with: arduino-cli lib install "DHT sensor library"
+libraries:
+  - "DHT sensor library"
+  - "Adafruit Unified Sensor"
+
